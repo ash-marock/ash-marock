@@ -1,6 +1,10 @@
 - 👋 Hello
 
-![Web Designer LinkedIn Banner](https://media.licdn.com/dms/image/D4D16AQFN0Ea2xgzUGQ/profile-displaybackgroundimage-shrink_350_1400/0/1676357187652?e=1682553600&v=beta&t=2afsthFGHU3H0PavTIjNm7LOx7CR-48mvQOgiaY4dGI)
+Portfolio: https://marock-tech-portfolio.netlify.app/
+
+
+
+https://media.licdn.com/dms/image/D4D16AQFN0Ea2xgzUGQ/profile-displaybackgroundimage-shrink_350_1400/0/1676357187652?e=1682553600&v=beta&t=2afsthFGHU3H0PavTIjNm7LOx7CR-48mvQOgiaY4dGI)
 
 ![TECHNOLOGIES-2](https://user-images.githubusercontent.com/110641005/190757131-4ab461a9-70e4-404f-b478-0c568540526d.png)
 
