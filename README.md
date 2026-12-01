@@ -1,4 +1,4 @@
-- 👋 Hello
+👋 Hello
 
 Portfolio: https://marock-tech-portfolio.netlify.app/
 
